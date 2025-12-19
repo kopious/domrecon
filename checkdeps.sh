@@ -17,7 +17,7 @@ PNAME=`ps -ocomm= $PPID`
 RECON_DIR=~/recon
 
 echo -en "\nChecking dependencies... "
-for name in assetfinder nuclei fff httprobe anew
+for name in assetfinder nuclei fff httprobe anew uv
 do
   [[ $(which $name 2>/dev/null) ]] || { echo -en "\n$name needs to be installed. Use 'sudo apt-get install $name'";deps=1; }
 done
